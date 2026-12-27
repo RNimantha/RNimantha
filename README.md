@@ -87,6 +87,27 @@ Currently the **Founder & AI Lead at DetaLabs AI**, where I architect and ship A
 | [EduSolve AI](https://github.com/RNimantha/all_you_need) | Extracts questions from uploaded documents and generates explained answers as PDFs | Next.js, TypeScript, Tailwind CSS, Supabase, OpenAI |
 | [DedupeAI Web](https://github.com/RNimantha/dedub_web) | Interface prototype for a customer data deduplication product | React, TypeScript, Vite, Tailwind CSS |
 
+#### Products (private repositories)
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| StelVoice | Real-estate sales conversation intelligence and sales QA platform | Python, FastAPI, PostgreSQL, Redis, Celery, Next.js |
+| HL Intelligence | Web frontend for StelVoice | React, TypeScript, Vite, Tailwind CSS |
+| ExamCraft AI | AI exam-authoring platform for Sri Lankan teachers, built by a team of two | Python, FastAPI, PostgreSQL, React, TypeScript |
+| DetaLabs AI Finance Hub | Income, expense and financial health tracking for startups | React, TypeScript, Vite, Tailwind CSS, Supabase |
+| [Personal Portfolio](https://nimantha.detalabsai.com/) | Portfolio site for AI engineering, data science and research work | React, TypeScript |
+
+#### Business Websites (private repositories)
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| Artist Tree Service | Responsive service website with project gallery and estimate form | React, TypeScript, Google Apps Script, Netlify |
+| Maa Oya Trails | Website for a Sri Lankan tour company | HTML, CSS |
+| Nestiq | Sri Lankan property marketplace application | TypeScript, Supabase |
+| Dubai Dreams Landing | Landing page for Dubai property investment opportunities | TypeScript, Supabase |
+| United Windows | Website for a Los Angeles window replacement company | TypeScript |
+| Settlers Cove Showcase | Marketing site for a property development | React, TypeScript, Vite, Tailwind CSS, Framer Motion |
+
 ### Research
 
 | Project | Description | Tech Stack |
