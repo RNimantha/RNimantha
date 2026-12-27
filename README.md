@@ -84,6 +84,8 @@ Currently the **Founder & AI Lead at DetaLabs AI**, where I architect and ship A
 |---|---|---|
 | [DetaLabs AI Website](https://github.com/RNimantha/detalabs-ai-app) | Company website for DetaLabs AI | Next.js, TypeScript, Tailwind CSS, Supabase, Cloudflare |
 | [FWC Plumbing & Rooter](https://github.com/RNimantha/FWS_companies) | Mobile-first lead-generation website | React, TypeScript, Vite, Tailwind CSS, Netlify |
+| [EduSolve AI](https://github.com/RNimantha/all_you_need) | Extracts questions from uploaded documents and generates explained answers as PDFs | Next.js, TypeScript, Tailwind CSS, Supabase, OpenAI |
+| [DedupeAI Web](https://github.com/RNimantha/dedub_web) | Interface prototype for a customer data deduplication product | React, TypeScript, Vite, Tailwind CSS |
 
 ### Research
 
