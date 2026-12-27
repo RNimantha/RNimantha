@@ -48,15 +48,48 @@ Currently the **Founder & AI Lead at DetaLabs AI**, where I architect and ship A
 
 ## Featured Projects
 
+### AI Agents & LLMs
+
 | Project | Description | Tech Stack |
 |---|---|---|
-| [ML-Projects](https://github.com/RNimantha/ML-Projects) | Applied ML: churn prediction, NLP with NLTK | Python, Jupyter, scikit-learn, NLTK |
-| [Data_Analysis](https://github.com/RNimantha/Data_Analysis) | EDA: Monte Carlo simulation & movie recommendations | Python, Jupyter, Pandas |
-| [Recommendation-Systems](https://github.com/RNimantha/Recommendation-Systems) | Collaborative & content-based recommendation engines | Python, Jupyter |
-| [Question-Assitance](https://github.com/RNimantha/Question-Assitance) | AI-powered question answering system | Python, OpenAI, RAG |
-| [End to End ML Pipeline](https://github.com/RNimantha/Pipeline) | ML pipeline automation and orchestration | Python,mlops,machine-learning, airflow, mlflow,docker, kubernetes |
-| [Agentic AI PoC](https://github.com/RNimantha/langgraph-MMM-forecasting.git) | Graph-based forecasting and marketing mix modeling PoC built with LangGraph, FastAPI, and deterministic ML pipelines. | Python, Langgraph,fastapi,Open AI, Claude |
-| [User-Entity-Resolution-Deduplication](https://github.com/RNimantha/User-Entity-Resolution-Deduplication) | User entity resolution and deduplication pipeline | Python, Spark, Autoencoder,Splink |
+| [Trend2POC](https://github.com/RNimantha/AI-Research-to-GitHub-Multi-Agent-System) | Multi-agent system that turns trending AI topics into technical reports and runnable proofs of concept | Python, React, TypeScript, OpenAI, Claude |
+| [AI Service Resolution Platform](https://github.com/RNimantha/AI-service-resolution-platform) | Broadband customer support platform with RAG, AI agents, diagnostics and case management | Python, FastAPI, Azure |
+| [Creative Prompt Agent](https://github.com/RNimantha/Creative_prompt_agent) | Multi-agent pipeline that writes, critiques and refines image generation prompts | Python, FastAPI, LangGraph, OpenAI, React |
+| [Forecasting & MMM Agent](https://github.com/RNimantha/langgraph-MMM-forecasting) | Graph-based forecasting and marketing mix modeling PoC with deterministic ML pipelines | Python, LangGraph, FastAPI, OpenAI, Claude |
+| [LLM Fine-Tuning for Text-to-SQL](https://github.com/RNimantha/LLM_fine_tune) | Fine-tunes Qwen2.5 for text-to-SQL with QLoRA on a single Colab GPU | Python, PEFT, Hugging Face |
+| [Small Model Benchmark Lab](https://github.com/RNimantha/small-model-finetuning-benchmark-lab) | Fine-tunes small models and benchmarks them against larger baselines | Python |
+| [Question Answering System](https://github.com/RNimantha/Question-Assitance) | AI-powered question answering system | Python, OpenAI, RAG |
+
+### Machine Learning & Data Science
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [FIFA World Cup 2026 Predictor](https://github.com/RNimantha/FIFA2026) | Match outcome and score models with Monte Carlo bracket simulation | Python, XGBoost, FastAPI |
+| [IPL 2026 Prediction](https://github.com/RNimantha/IPL_Prediction) | Champion prediction from 283K ball-by-ball deliveries across 19 seasons | Python, XGBoost, Jupyter |
+| [Reinforcement Learning from Scratch](https://github.com/RNimantha/ReEnLearn) | Educational notebooks on MDPs, dynamic programming, Monte Carlo and temporal-difference methods | Python, NumPy, Jupyter |
+| [Recommendation Systems](https://github.com/RNimantha/Recommendation-Systems) | Collaborative and content-based recommendation engines | Python, Jupyter |
+| [ML Projects](https://github.com/RNimantha/ML-Projects) | Applied ML: churn prediction, NLP with NLTK | Python, Jupyter, scikit-learn, NLTK |
+| [Data Analysis](https://github.com/RNimantha/Data_Analysis) | EDA: Monte Carlo simulation and movie recommendations | Python, Jupyter, Pandas |
+
+### MLOps & Data Engineering
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [End-to-End ML Pipeline](https://github.com/RNimantha/Pipeline) | Automated ingestion, validation, training, deployment, monitoring and rollback | Python, Airflow, MLflow, Docker, Kubernetes |
+| [User Entity Resolution](https://github.com/RNimantha/User-Entity-Resolution-Deduplication) | Scalable pipeline for deduplicating customer records with embeddings and MinHash blocking | Python, PySpark, Databricks, Delta Lake |
+
+### Web Development
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [DetaLabs AI Website](https://github.com/RNimantha/detalabs-ai-app) | Company website for DetaLabs AI | Next.js, TypeScript, Tailwind CSS, Supabase, Cloudflare |
+| [FWC Plumbing & Rooter](https://github.com/RNimantha/FWS_companies) | Mobile-first lead-generation website | React, TypeScript, Vite, Tailwind CSS, Netlify |
+
+### Research
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [Hybrid Quantum-Classical 3D Segmentation](https://github.com/RNimantha/phototype) | Variational quantum patch encoder feeding a 3D U-Net, compared with classical baselines on synthetic volumes | Python, PyTorch, PennyLane |
 
 ---
 
